@@ -1,0 +1,10 @@
+{
+  "name": "Cadence",
+  "description": "Natural AI voice synthesis, expressive dual-speaker dialogue studio, and custom voice design powered by Gemini 3.8 TTS.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
